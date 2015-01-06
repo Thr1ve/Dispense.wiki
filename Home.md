@@ -11,6 +11,7 @@ Welcome to the Dispense wiki!
 * Finish Backend functionality
 
     - SQL or different Database?
+        + LevelDB?
     - Used Codes Database / functionality
 
 * Test Cross-Browser
@@ -26,6 +27,12 @@ Welcome to the Dispense wiki!
 
 
 ### Additional planned features
+
+* Search results traversable with keyboard
+     - Tab key used here or to change views?
+
+* Views changable with keyboard
+    - Tab key Used here or to traverse search results?
 
 * Different copy-pastable formats of received Code
 
