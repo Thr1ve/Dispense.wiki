@@ -33,4 +33,8 @@ Welcome to the Dispense wiki!
 
 * Authentication ?
 
-* Write Tests
+* Write / Automate Tests
+
+* Second search option (show all products, remove by filter with categories i.e. "dummies," "Higher Ed," etc
+
+* Usage monitoring? ( functions that send simple data to record things like how many times the home page search was used vs the second search option)
