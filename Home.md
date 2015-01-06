@@ -49,3 +49,5 @@ Welcome to the Dispense wiki!
 * Usage monitoring? ( functions that send simple data to record things like how many times the home page search was used vs the second search option)
 
 * Replace Ampersand View with Famo.us / write Amerpsand-Famous-VIew
+
+* "Report Issue" option 
