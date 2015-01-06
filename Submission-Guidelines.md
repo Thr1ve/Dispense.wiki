@@ -1,4 +1,4 @@
-This is a simple list of things we really should do with EACH change we make to be sure we have not broken anything else. These need to be moved to automated tests once we learn how.
+This is a simple list of things we really should do with EACH change (As in, whenever you save a file...even if you aren't committing changes...) we make to be sure we have not broken anything else. These need to be moved to automated tests once we learn how.
 
 ####Dispense App
 
