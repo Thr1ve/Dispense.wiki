@@ -28,6 +28,8 @@ Welcome to the Dispense wiki!
 
 ### Additional planned features
 
+* Cursor focus solely on input box on homepage and filters on secondary search option
+
 * Search results traversable with keyboard
      - Tab key used here or to change views?
 
@@ -45,3 +47,5 @@ Welcome to the Dispense wiki!
 * Second search option (show all products, remove by filter with categories i.e. "dummies," "Higher Ed," etc
 
 * Usage monitoring? ( functions that send simple data to record things like how many times the home page search was used vs the second search option)
+
+* Replace Ampersand View with Famo.us / write Amerpsand-Famous-VIew
