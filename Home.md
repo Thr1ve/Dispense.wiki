@@ -1,0 +1,36 @@
+Welcome to the Dispense wiki!
+
+## Checklist
+
+### Production-Ready necessities
+
+* Figure out DNS Situation for server
+
+* Review / Research Firewall / security settings on server
+
+* Finish Backend functionality
+
+    - SQL or different Database?
+    - Used Codes Database / functionality
+
+* Test Cross-Browser
+    - Firefox
+    - Chrome
+    - Safari
+    - IE 9
+    - IE 10
+    - IE 11
+
+* Stress Test
+    - What's the absolute maximum number of codes we'll ever see in the database? Put 1500 codes in each product and see how app functions
+
+
+### Additional planned features
+
+* Different copy-pastable formats of received Code
+
+* Display number of codes remaining on each product view/panel
+
+* Authentication ?
+
+* Write Tests
