@@ -2,6 +2,8 @@
 
 ### Production-Ready necessities
 
+* Setup NodeBB and start developing plugins for all functionality.
+
 * Better Landing Page for demo
 
 * Product manager emails sent out when codes are low for the products they manage... ability for them to easily add the codes on the app themselves so Sean doesn't have to?
