@@ -4,6 +4,8 @@ Welcome to the Dispense wiki!
 
 ### Production-Ready necessities
 
+* Better Landing Page for demo
+
 * Figure out DNS Situation for server
 
 * Review / Research Firewall / security settings on server
