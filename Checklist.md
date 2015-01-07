@@ -1,5 +1,3 @@
-Welcome to the Dispense wiki!
-
 ## Checklist
 
 ### Production-Ready necessities
