@@ -28,6 +28,8 @@ Welcome to the Dispense wiki!
 
 ### Additional planned features
 
+* History / Backbutton usage
+
 * Cursor focus solely on input box on homepage and filters on secondary search option
 
 * Search results traversable with keyboard
