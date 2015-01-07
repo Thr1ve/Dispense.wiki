@@ -4,9 +4,13 @@
 
 * Better Landing Page for demo
 
-* Figure out DNS Situation for server
+* Product manager emails sent out when codes are low for the products they manage... ability for them to easily add the codes on the app themselves so Sean doesn't have to?
 
-* Review / Research Firewall / security settings on server
+* Ability to add/delete/manage existing products.
+
+* Figure out DNS Situation for server // Most likely just an email to IT asking them what's needed to take it live. Not necessary until app is complete and approved for replacement.
+
+* Review / Research Firewall / security settings on server // Most likely an email to IT asking if windows authentication is applied to the directory or to the app. Not necessary until app is complete and approved for replacement. Worst case scenario is we have separate user accounts from SSO, and then a whitelist.
 
 * Finish Backend functionality
 
@@ -18,13 +22,17 @@
     - Firefox
     - Chrome
     - Safari
+	- IE 8
     - IE 9
     - IE 10
     - IE 11
 
-* Stress Test
-    - What's the absolute maximum number of codes we'll ever see in the database? Put 1500 codes in each product and see how app functions
+* Beta Session
+	- Have frequent users test out the demo for feedback/suggestions before we submit to Sean. This will allow us to have the ideas from everyone who uses it incorporated BEFORE management gets their input.
 
+* Stress Test
+    - What's the absolute maximum number of codes we'll ever see in the database? Put 20K codes in each product and see how app functions
+	
 
 ### Additional planned features
 
@@ -53,3 +61,5 @@
 * Replace Ampersand View with Famo.us / write Amerpsand-Famous-VIew
 
 * "Report Issue" option 
+
+* Recycled Codes
