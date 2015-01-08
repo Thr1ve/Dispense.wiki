@@ -2,7 +2,7 @@
 
 ### For Beta
 
-* ~~Better Landing Page for demo~~ (Using Ghost
+* ~~Better Landing Page for demo~~ (Using Ghost)
     - Write page
 
 * Test Cross-Browser
