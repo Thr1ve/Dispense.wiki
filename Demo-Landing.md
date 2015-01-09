@@ -33,8 +33,8 @@ __LET US KNOW__ by clicking the "feedback" button in the app!
 
 ### Feedback 2.0
 
-Do you have any knowledge of Javascript, Node.js, or modern web technologies/development in general ? 
+Do you have any knowledge of Javascript or Node.js ? 
 
-If you do, and you'd like to get involved, you can find the repo for Dispense at: https://github.com/Thr1ve/Dispense
+If you do, and you'd like to get involved, you can find the repo for Dispense at: https://github.com/Thr1ve/Dispense. Pull requests are welcome! 
 
-If you don't, and you'd like to learn, please let me know! I would love nothing more than to help you learn however I can!
+If you don't, and you'd like to learn, please let me know! I would love nothing more than to help you learn however I can.
