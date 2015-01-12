@@ -1,9 +1,9 @@
 ## Checklist
 
-### For Beta
+### For Alpha
 
 * ~~Better Landing Page for demo~~ (Using Ghost)
-    - Write page
+    - ~~Write page~~
 
 * Test Cross-Browser
     - Firefox
@@ -14,18 +14,18 @@
     - IE 10
     - IE 11
 
+* ~~Better representation of UI functionality~~
+    - ~~Cursor focus solely on input box on homepage~~
+    - ~~Search results traversable with keyboard~~
+    - ~~Different copy-pastable formats of received Code~~
+    - ~~"Report Issue" option~~
+
+### Production-Ready necessities
+
 * Finish Backend functionality
     - ~~SQL or different Database?~~ (SQL for now)
         + ~~LevelDB?~~
     - Used Codes Database / functionality
-
-* Better representation of UI functionality
-    - Cursor focus solely on input box on homepage and filters on secondary search option
-    - Search results traversable with keyboard
-    - Different copy-pastable formats of received Code
-    - "Report Issue" option
-
-### Production-Ready necessities
 
 
 * Product manager emails sent out when codes are low for the products they manage... ability for them to easily add the codes on the app themselves so Sean doesn't have to?
